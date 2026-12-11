@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bean</title>
+<link rel="icon" type="image/png" href="./coffee-bean.png">
+<link rel="stylesheet" href="styles.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Bean</h1>
+    <div class="stats"><span>Score <b id="score">0</b></span><span>Lives <b id="lives">3</b></span></div>
+  </header>
+  <canvas id="board" width="800" height="480" aria-label="Brick-breaker playfield"></canvas>
+  <footer>
+    <div><p id="status" role="status">Ready to launch</p><p class="hint">Move with ← →, mouse, or touch</p></div>
+    <button id="action" type="button">Launch</button>
+  </footer>
+</main>
+</body>
+</html>
