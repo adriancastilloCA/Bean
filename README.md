@@ -1,6 +1,6 @@
-# Beanz
+# Bean
 
-Beanz is a game I vibe-coded for a class project. It’s inspired by the
+Bean is a game I vibe-coded for a class project. It’s inspired by the
 classic arcade game *Arkanoid*, but it’s coffee-themed.
 
 [Play Beanz](https://bean-5ic.pages.dev/)
